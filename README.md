@@ -55,8 +55,10 @@ SKYCAST uses the [OpenWeatherMap API](https://openweathermap.org/api). You'll ne
      window.SKYCAST_CONFIG = {
        apiKey: 'ea8f90cc35f75621b81053598cc0cb55'
      };
-     ```
 
+     
+     ```
+apiKey: 'ea8f90cc35f75621b81053598cc0cb55'
 ## Project Structure
 
 ```
